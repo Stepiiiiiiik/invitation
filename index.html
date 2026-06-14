@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Приглашение</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Montserrat:wght@300;400;500;600;700&family=Pacifico&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Прогресс-точки навигации -->
+  <nav class="dots" aria-label="Навигация по страницам">
+    <a href="#page1" class="dot is-active" data-page="1" title="Мы"></a>
+    <a href="#page2" class="dot" data-page="2" title="Ресторан"></a>
+    <a href="#page3" class="dot" data-page="3" title="Кино"></a>
+    <a href="#page4" class="dot" data-page="4" title="Согласие"></a>
+  </nav>
+
+  <main class="scroller">
+
+    <!-- СТРАНИЦА 1 — нежные пастельные тона -->
+    <section class="page page--pastel" id="page1">
+      <div class="hearts" aria-hidden="true"></div>
+      <div class="page__inner">
+        <div class="photo-frame photo-frame--us reveal" data-reveal="up">
+          <img src="images/we.png" alt="Мы вместе" />
+        </div>
+        <div class="text-block">
+          <p class="kicker reveal" data-reveal="up">Моя кисяяяяяяяяяяяяяя</p>
+          <h1 class="title-script reveal" data-reveal="up">Мы вместе<br>уже целый год</h1>
+          <p class="lead reveal" data-reveal="up">
+            И это самый незабываемый и чудесный год в моей жизни<br> И я хотел бы в честь этого события пригласить тебя на
+            <span class="accent">романтический вечер💞</span>
+          </p>
+          <p class="lead reveal" data-reveal="up">
+            Подробности и программа ниже
+          </p>
+        </div>
+      </div>
+      <a href="#page2" class="scroll-hint" aria-label="Листать дальше">
+        <span>листай вниз</span>
+        <span class="chevron"></span>
+      </a>
+    </section>
+
+    <!-- СТРАНИЦА 2 — яркий грузинский ресторан -->
+    <section class="page page--georgian" id="page2">
+      <div class="page__inner page__inner--georgian">
+        <div class="text-block text-block--center">
+          <p class="kicker kicker--light reveal" data-reveal="up">этап первый · ужин</p>
+          <h2 class="title-script reveal" data-reveal="up">Грузинский ресторан<br>«Мама ТАТА»</h2>
+          <ul class="info-list reveal" data-reveal="up">
+            <li><span class="info-label">Когда</span><span class="info-value">16.06 · 19:00</span></li>
+            <li><span class="info-label">Где</span><span class="info-value">Большой проспект П.С., 56</span></li>
+          </ul>
+          <p class="lead lead--light reveal" data-reveal="up">
+            Хачапури, хинкали, люля и бокал вина под грузинские мотивы 🍷
+          </p>
+        </div>
+
+        <!-- Разбросанные фото блюд -->
+        <div class="dish dish--1 reveal" data-reveal="zoom">
+          <img src="images/hach.png" alt="Аджарский хачапури" />
+        </div>
+        <div class="dish dish--2 reveal" data-reveal="zoom">
+          <img src="images/hinkali.png" alt="Хинкали" />
+        </div>
+        <div class="dish dish--3 reveal" data-reveal="zoom">
+          <img src="images/lula.png" alt="Люля-кебаб" />
+        </div>
+      </div>
+      <a href="#page3" class="scroll-hint scroll-hint--light" aria-label="Листать дальше">
+        <span>листай вниз</span>
+        <span class="chevron"></span>
+      </a>
+    </section>
+
+    <!-- СТРАНИЦА 3 — красные тона, кинотеатр Мираж -->
+    <section class="page page--cinema" id="page3">
+      <div class="film-grain" aria-hidden="true"></div>
+      <div class="page__inner page__inner--cinema">
+        <div class="mj reveal" data-reveal="left">
+          <img src="images/mikle.png" alt="Майкл Джексон" />
+        </div>
+        <div class="text-block">
+          <p class="kicker kicker--gold reveal" data-reveal="up">этап второй · кино</p>
+          <h2 class="title-script title-script--gold reveal" data-reveal="up">Фильм<br>про Майкла Джексона</h2>
+          <ul class="info-list info-list--cinema reveal" data-reveal="up">
+            <li><span class="info-label">Когда</span><span class="info-value">16.06 · 21:20</span></li>
+            <li><span class="info-label">Где</span><span class="info-value">Кинотеатр «Мираж» на&nbsp;Большом</span></li>
+          </ul>
+          <p class="lead lead--light reveal" data-reveal="up">
+            Большой экран, попкорн и легенда мировой музыки 🎬
+          </p>
+        </div>
+      </div>
+      <a href="#page4" class="scroll-hint scroll-hint--light" aria-label="Листать дальше">
+        <span>листай вниз</span>
+        <span class="chevron"></span>
+      </a>
+    </section>
+
+    <!-- СТРАНИЦА 4 — снова пастель, как начало -->
+    <section class="page page--pastel page--final" id="page4">
+      <canvas class="fireworks" aria-hidden="true"></canvas>
+      <div class="page__inner page__inner--final">
+        <div class="text-block text-block--center">
+          <p class="kicker reveal" data-reveal="up">ну что, договорились?</p>
+          <h2 class="title-script reveal" data-reveal="up">Ты со мной?</h2>
+          <p class="lead reveal" data-reveal="up">
+            Нажми на кнопку, если ты согласна на романтический вечер
+          </p>
+          <button class="agree-btn reveal" data-reveal="up" id="agreeBtn">Согласиться</button>
+          <p class="yay" id="yay">Ура! Жду тебя 16 июня ❤️</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
